@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #f8cce0, #d7a1f0);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #6a0dad;
+            margin-bottom: 10px;
+        }
+        #month-selector {
+            margin-bottom: 20px;
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+        #calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 12px;
+            max-width: 1000px;
+            margin-top: 20px;
+        }
+        .day {
+            background: #fff0f7;
+            border: 2px solid #d7a1f0;
+            border-radius: 15px;
+            padding: 10px;
+            min-height: 130px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s;
+        }
+        .day:hover {
+            transform: scale(1.05);
+        }
+        .day header {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #b300b3;
+            text-align: center;
+        }
+        .tasks {
+            flex-grow: 1;
+            overflow-y: auto;
+            margin-bottom: 5px;
+        }
+        .task {
+            background: #f3d1f5;
+            margin: 3px 0;
+            padding: 5px;
+            border-radius: 8px;
+            font-size: 0.9em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .task.completed {
+            background: #d0f0d7;
+            text-decoration: line-through;
+            color: #555;
+        }
+        .task button {
+            background: #b300b3;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            padding: 2px 6px;
+            cursor: pointer;
+            font-size: 0.8em;
+        }
+        .task button:hover {
+            background: #800080;
+        }
+        .add-task-btn {
+            margin-top: 5px;
+            padding: 6px;
+            border: none;
+            background: #d77ff0;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9em;
+        }
+        .add-task-btn:hover {
+            background: #b300b3;
+        }
+    </style>
+</head>
+<body>
+   <img src="/ChatGPT Image 17 de set. de 2025, 15_12_35.png" alt="Tarefas & Sonhos" style="width: 250px; margin-bottom:20px;">
+
+    <select id="month-selector"></select>
+
+    <div id="calendar"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
